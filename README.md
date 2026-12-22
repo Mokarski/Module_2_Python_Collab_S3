@@ -172,7 +172,7 @@ flowchart LR
 
 ```text
 .
-├── Alekseev_Python_HW_Module2_Colab.ipynb
+├── /Cllab/Alekseev_Python_HW_Module2_Colab.ipynb
 └── README.md
 ```
 
