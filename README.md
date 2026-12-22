@@ -20,7 +20,7 @@
 
 Проект представляет собой Google Colab-ноутбук для end-to-end анализа авиаперевозок США за **январь и февраль 2024 года**. Данные рейсов и погодных наблюдений METAR читаются из S3-совместимого хранилища, проходят валидацию через Pydantic, публикуются в Parquet и используются для аналитических отчётов на Spark SQL.
 
-Ноутбук: [`Alekseev_Python_HW_Module2_Colab.ipynb`](./Alekseev_Python_HW_Module2_Colab.ipynb)
+Ноутбук: [`Alekseev_Python_HW_Module2_Colab.ipynb`](./Cllab/Alekseev_Python_HW_Module2_Colab.ipynb)
 
 **Студент:** Алексеев Александр Валерьевич  
 **Вариант:** первая буква фамилии **А** → период **январь–февраль 2024**  
