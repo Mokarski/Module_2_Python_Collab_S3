@@ -173,6 +173,8 @@ flowchart LR
 ```text
 .
 ├── /Cllab/Alekseev_Python_HW_Module2_Colab.ipynb
+├── /pdf
+├── /screenshots
 └── README.md
 ```
 
